@@ -1,0 +1,68 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: ezz-contact-buttons 1.0.0\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Domain: ezz-contact-buttons\n"
+
+msgid "Contact us"
+msgstr "تواصل معنا"
+
+msgid "Call"
+msgstr "اتصل"
+
+msgid "WhatsApp"
+msgstr "واتساب"
+
+msgid "Contact Buttons"
+msgstr "أزرار التواصل"
+
+msgid "Settings"
+msgstr "الإعدادات"
+
+msgid "The WhatsApp number was not saved. Write it with the country code, for example 201001234567."
+msgstr "لم يُحفظ رقم واتساب. اكتبه بكود الدولة، مثل 201001234567."
+
+msgid "WhatsApp number"
+msgstr "رقم واتساب"
+
+msgid "With the country code, for example 201001234567. Leave it empty to hide the button."
+msgstr "بكود الدولة، مثل 201001234567. اتركه فارغًا لإخفاء الزر."
+
+msgid "Phone number"
+msgstr "رقم التليفون"
+
+msgid "Short numbers such as 19000 work too. Leave it empty to hide the button."
+msgstr "الأرقام المختصرة مثل 19000 تعمل أيضًا. اتركه فارغًا لإخفاء الزر."
+
+msgid "Message on Arabic pages"
+msgstr "الرسالة في الصفحات العربية"
+
+msgid "Message on other pages"
+msgstr "الرسالة في باقي الصفحات"
+
+msgid "Position"
+msgstr "المكان"
+
+msgid "End of the line (right in English, left in Arabic)"
+msgstr "نهاية السطر (يمين في الإنجليزية، شمال في العربية)"
+
+msgid "Start of the line (left in English, right in Arabic)"
+msgstr "بداية السطر (شمال في الإنجليزية، يمين في العربية)"
+
+msgid "Show on"
+msgstr "يظهر على"
+
+msgid "All screens"
+msgstr "كل الشاشات"
+
+msgid "Small screens only"
+msgstr "الشاشات الصغيرة فقط"
+
+msgid "Hide on pages"
+msgstr "إخفاء في الصفحات"
+
+msgid "Page or post IDs, separated by commas."
+msgstr "أرقام (ID) الصفحات أو المقالات، وبينها فاصلة."

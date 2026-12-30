@@ -1,0 +1,68 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: ezz-contact-buttons 1.0.0\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Domain: ezz-contact-buttons\n"
+
+msgid "Contact us"
+msgstr ""
+
+msgid "Call"
+msgstr ""
+
+msgid "WhatsApp"
+msgstr ""
+
+msgid "Contact Buttons"
+msgstr ""
+
+msgid "Settings"
+msgstr ""
+
+msgid "The WhatsApp number was not saved. Write it with the country code, for example 201001234567."
+msgstr ""
+
+msgid "WhatsApp number"
+msgstr ""
+
+msgid "With the country code, for example 201001234567. Leave it empty to hide the button."
+msgstr ""
+
+msgid "Phone number"
+msgstr ""
+
+msgid "Short numbers such as 19000 work too. Leave it empty to hide the button."
+msgstr ""
+
+msgid "Message on Arabic pages"
+msgstr ""
+
+msgid "Message on other pages"
+msgstr ""
+
+msgid "Position"
+msgstr ""
+
+msgid "End of the line (right in English, left in Arabic)"
+msgstr ""
+
+msgid "Start of the line (left in English, right in Arabic)"
+msgstr ""
+
+msgid "Show on"
+msgstr ""
+
+msgid "All screens"
+msgstr ""
+
+msgid "Small screens only"
+msgstr ""
+
+msgid "Hide on pages"
+msgstr ""
+
+msgid "Page or post IDs, separated by commas."
+msgstr ""
